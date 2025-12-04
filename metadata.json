@@ -1,0 +1,7 @@
+{
+  "name": "SciVector AI",
+  "description": "A professional-grade, AI-powered vector graphics editor designed for scientific figures. Features layer management, pen tools, boolean operations via AI, and direct export.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
